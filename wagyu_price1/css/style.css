@@ -6,6 +6,10 @@ body {
   border-radius: 0;
 }
 
+.card:hover{
+  background-color: pink;
+}
+
 a {
   color: #fff;
 }
@@ -66,7 +70,12 @@ footer {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 15px;
+  ;
 }
+
+/* .card-deck.row:hover {
+  background-color: pink;
+} */
 
 .card-deck.row > .card {
   width: auto;
