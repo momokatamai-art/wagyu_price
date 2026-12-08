@@ -6,6 +6,10 @@ body {
   border-radius: 0;
 }
 
+.card:hover{
+  background-color: #17a2b8;
+}
+
 a {
   color: #fff;
 }
